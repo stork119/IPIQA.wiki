@@ -1,3 +1,3 @@
-# 1. IPIQA v 1.0
+# 1. IPIQA v 0.001
 
-# 2. IPIQA v 1.1
+# 2. IPIQA v 0.002
